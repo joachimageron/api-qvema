@@ -26,10 +26,10 @@ Voici la feuille de route technique pour développer l'API.
 
 ### 4. Gestion des Utilisateurs et Intérêts (UsersModule & InterestsModule)
 
-* [ ] `GET /interests` (Public) : Liste des catégories.
-* [ ] `POST /users/interests` & `GET /users/interests` : Gérer la table de jointure User/Interests.
-* [ ] `GET /users/profile` : Extraction des données via l'objet `req.user`.
-* [ ] `PUT /users/profile` : Mise à jour du profil.
+* [x] `GET /interests` (Public) : Liste des catégories.
+* [x] `POST /users/interests` & `GET /users/interests` : Gérer la table de jointure User/Interests.
+* [x] `GET /users/profile` : Extraction des données via l'objet `req.user`.
+* [x] `PUT /users/profile` : Mise à jour du profil.
 
 ### 5. Gestion des Projets (ProjectsModule)
 

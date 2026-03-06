@@ -5,6 +5,8 @@ import { TypeOrmModule } from '@nestjs/typeorm';
 import { AuthModule } from './auth/auth.module';
 import { JwtAuthGuard } from './common/guards/jwt-auth.guard';
 import { RolesGuard } from './common/guards/roles.guard';
+import { InterestsModule } from './interests/interests.module';
+import { UsersModule } from './users/users.module';
 import { AppController } from './app.controller';
 import { AppService } from './app.service';
 
@@ -26,6 +28,8 @@ import { AppService } from './app.service';
       }),
     }),
     AuthModule,
+    InterestsModule,
+    UsersModule,
   ],
   controllers: [AppController],
   providers: [
