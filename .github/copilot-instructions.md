@@ -43,7 +43,7 @@ src/
   auth/          # JWT register/login, JwtStrategy, AuthGuard
   users/         # Profile CRUD, interest associations
   interests/     # Interest entity & listing
-  projects/      # Project CRUD + recommendations
+  projects/      # Project CRUD + recommendations (category.entity.ts lives here)
   investments/   # Investment CRUD
   admin/         # Admin-only views (users, investments)
   common/
@@ -60,7 +60,8 @@ src/
 |---|---|
 | `User` | `id` (UUID), `email`, `password` (hashed), `role: Role` |
 | `Interest` | `id`, `name` — ManyToMany ↔ User |
-| `Project` | `id`, `title`, `description`, `budget`, `category` — ManyToOne → User (owner) |
+| `Category` | `id`, `name` — ManyToOne ← Project |  
+| `Project` | `id`, `title`, `description`, `budget` — ManyToOne → Category, ManyToOne → User (owner) |
 | `Investment` | `id`, `amount`, `date` — ManyToOne → User (investor), ManyToOne → Project |
 
 - IDs are **UUIDs** (`@PrimaryGeneratedColumn('uuid')`).
