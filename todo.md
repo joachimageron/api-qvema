@@ -4,16 +4,16 @@ Voici la feuille de route technique pour développer l'API.
 
 * [x] Générer le projet NestJS (`nest new api-qvema`).
 * [x] Installer les dépendances : `@nestjs/typeorm typeorm mysql2 @nestjs/jwt @nestjs/passport passport passport-jwt bcrypt @types/bcrypt`.
-* [ ] Configurer `@nestjs/config` pour charger les variables d'environnement (`.env`).
-* [ ] Configurer la connexion TypeORM dans `app.module.ts`.
-* [ ] Congigurer nestjs pour utiliser fastify
+* [x] Configurer `@nestjs/config` pour charger les variables d'environnement (`.env`).
+* [x] Configurer la connexion TypeORM dans `app.module.ts`.
+* [x] Configurer nestjs pour utiliser fastify
     
 ### 2. Modélisation de la Base de Données (Entities TypeORM)
 
-* [ ] **User** : `id` (UUID), `email`, `password` (hash), `role` (Enum: entrepreneur, investor, admin).
-* [ ] **Interest** : `id`, `name` (Ex: Tech, Écologie). Relation `ManyToMany` avec `User`.
-* [ ] **Project** : `id`, `title`, `description`, `budget`, `category`. Relation `ManyToOne` (owner -> User).
-* [ ] **Investment** : `id`, `amount`, `date`. Relations `ManyToOne` (investor -> User, project -> Project).
+* [x] **User** : `id` (UUID), `email`, `password` (hash), `role` (Enum: entrepreneur, investor, admin).
+* [x] **Interest** : `id`, `name` (Ex: Tech, Écologie). Relation `ManyToMany` avec `User`.
+* [x] **Project** : `id`, `title`, `description`, `budget`, `category`. Relation `ManyToOne` (owner -> User).
+* [x] **Investment** : `id`, `amount`, `date`. Relations `ManyToOne` (investor -> User, project -> Project).
 
 ### 3. Sécurité & Authentification (AuthModule)
 
@@ -55,4 +55,4 @@ Voici la feuille de route technique pour développer l'API.
 
 * [ ] Écrire le `Dockerfile` multi-stage pour le build NestJS.
 * [ ] Créer le `docker-compose.yml` (App + DB) si nécessaire.
-* [ ] Pousser le code et configurer le déploiement continu sur ton instance Dokploy.
+* [ ] Créer un workflow GitHub Actions pour CI/CD (test + build + push image).
