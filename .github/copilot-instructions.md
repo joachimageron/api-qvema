@@ -154,6 +154,7 @@ src/
 ---
 
 ## Build & Run
+Use `pnpm` to install dependencies and run the application. Always test your changes to validate your implementation.
 
 ```bash
 pnpm install

@@ -17,12 +17,12 @@ Voici la feuille de route technique pour développer l'API.
 
 ### 3. Sécurité & Authentification (AuthModule)
 
-* [ ] Implémenter le hachage du mot de passe avec `bcrypt` dans le service d'inscription.
-* [ ] Créer `POST /auth/register` (Public).
-* [ ] Créer `POST /auth/login` avec signature et renvoi du token JWT.
-* [ ] Configurer la `JwtStrategy` et créer le Guard d'authentification (`AuthGuard('jwt')`).
-* [ ] Créer le décorateur custom `@Roles(...)`.
-* [ ] Créer le Guard `RolesGuard` pour valider les permissions selon le payload du token.
+* [x] Implémenter le hachage du mot de passe avec `bcrypt` dans le service d'inscription.
+* [x] Créer `POST /auth/register` (Public).
+* [x] Créer `POST /auth/login` avec signature et renvoi du token JWT.
+* [x] Configurer la `JwtStrategy` et créer le Guard d'authentification (`AuthGuard('jwt')`).
+* [x] Créer le décorateur custom `@Roles(...)`.
+* [x] Créer le Guard `RolesGuard` pour valider les permissions selon le payload du token.
 
 ### 4. Gestion des Utilisateurs et Intérêts (UsersModule & InterestsModule)
 
