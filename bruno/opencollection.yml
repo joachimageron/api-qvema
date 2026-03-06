@@ -2,6 +2,22 @@ opencollection: 1.0.0
 
 info:
   name: api-qvema
+config:
+  proxy:
+    inherit: true
+    config:
+      protocol: http
+      hostname: ""
+      port: ""
+      auth:
+        username: ""
+        password: ""
+      bypassProxy: ""
+
+request:
+  auth:
+    type: bearer
+    token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJhNzU3NTNmZS0yYjUxLTQ2YzUtOTUzYS1iYjM0YmQ5Y2Y3MjEiLCJyb2xlIjoiZW50cmVwcmVuZXVyIiwiaWF0IjoxNzcyNzk1OTQ5LCJleHAiOjE3NzI3OTk1NDl9.8GkIUWRD5ibPaxWXw1ZkIhknuLHQnin4D9_jFSy6j-M
 bundled: false
 extensions:
   bruno:
