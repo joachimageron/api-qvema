@@ -3,7 +3,7 @@ Voici la feuille de route technique pour développer l'API.
 ### 1. Initialisation & Configuration
 
 * [x] Générer le projet NestJS (`nest new api-qvema`).
-* [ ] Installer les dépendances : `@nestjs/typeorm typeorm mysql2 @nestjs/jwt @nestjs/passport passport passport-jwt bcrypt @types/bcrypt`.
+* [x] Installer les dépendances : `@nestjs/typeorm typeorm mysql2 @nestjs/jwt @nestjs/passport passport passport-jwt bcrypt @types/bcrypt`.
 * [ ] Configurer `@nestjs/config` pour charger les variables d'environnement (`.env`).
 * [ ] Configurer la connexion TypeORM dans `app.module.ts`.
 * [ ] Congigurer nestjs pour utiliser fastify
