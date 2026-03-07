@@ -1,9 +1,4 @@
-import {
-  Column,
-  Entity,
-  ManyToOne,
-  PrimaryGeneratedColumn,
-} from 'typeorm';
+import { Column, Entity, ManyToOne, PrimaryGeneratedColumn } from 'typeorm';
 import { User } from '../users/user.entity';
 import { Category } from './category.entity';
 
@@ -21,7 +16,11 @@ export class Project {
   @Column({ type: 'decimal', precision: 15, scale: 2 })
   budget: number;
 
-  @ManyToOne(() => Category, { eager: true, onDelete: 'SET NULL', nullable: true })
+  @ManyToOne(() => Category, {
+    eager: true,
+    onDelete: 'SET NULL',
+    nullable: true,
+  })
   category: Category;
 
   @Column({ nullable: true })

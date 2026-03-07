@@ -33,23 +33,23 @@ Voici la feuille de route technique pour développer l'API.
 
 ### 5. Gestion des Projets (ProjectsModule)
 
-* [ ] `POST /projects` : Restreint via `@Roles('entrepreneur')`. Injection automatique de l'`ownerId` via le token.
-* [ ] `GET /projects` & `GET /projects/:id` : Lecture accessible à tous les utilisateurs authentifiés.
-* [ ] `PUT /projects/:id` & `DELETE /projects/:id` : Logique métier pour vérifier que `req.user.id === project.ownerId` (ou rôle Admin pour le DELETE).
-* [ ] `GET /projects/recommended` : Requête TypeORM (QueryBuilder) pour filtrer les projets selon les intérêts liés au profil de l'investisseur.
+* [x] `POST /projects` : Restreint via `@Roles('entrepreneur')`. Injection automatique de l'`ownerId` via le token.
+* [x] `GET /projects` & `GET /projects/:id` : Lecture accessible à tous les utilisateurs authentifiés.
+* [x] `PUT /projects/:id` & `DELETE /projects/:id` : Logique métier pour vérifier que `req.user.id === project.ownerId` (ou rôle Admin pour le DELETE).
+* [x] `GET /projects/recommended` : Requête TypeORM (QueryBuilder) pour filtrer les projets selon les intérêts liés au profil de l'investisseur.
 
 ### 6. Gestion des Investissements (InvestmentsModule)
 
-* [ ] `POST /investments` : Restreint via `@Roles('investor')`.
-* [ ] `GET /investments` : Retourne les investissements où `investorId === req.user.id`.
-* [ ] `GET /investments/project/:id` : Vérifier que le demandeur est l'entrepreneur propriétaire du projet.
-* [ ] `DELETE /investments/:id` : Annulation par l'investisseur.
+* [x] `POST /investments` : Restreint via `@Roles('investor')`.
+* [x] `GET /investments` : Retourne les investissements où `investorId === req.user.id`.
+* [x] `GET /investments/project/:id` : Vérifier que le demandeur est l'entrepreneur propriétaire du projet.
+* [x] `DELETE /investments/:id` : Annulation par l'investisseur.
 
 ### 7. Administration (AdminModule)
 
-* [ ] Appliquer `@Roles('admin')` sur l'ensemble du contrôleur.
-* [ ] `GET /admin/users` & `DELETE /admin/users/:id` : Gestion globale des comptes.
-* [ ] `GET /admin/investments` : Vue globale de toutes les transactions.
+* [x] Appliquer `@Roles('admin')` sur l'ensemble du contrôleur.
+* [x] `GET /admin/users` & `DELETE /admin/users/:id` : Gestion globale des comptes.
+* [x] `GET /admin/investments` : Vue globale de toutes les transactions.
 
 ### 8. Déploiement
 
